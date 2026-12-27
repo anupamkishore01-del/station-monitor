@@ -1,0 +1,139 @@
+{
+  "httpx": "0.28.1",
+  "output": "artifacts/benchmark-isolated/benchmark-xkkjoy2g",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.9",
+  "scenario": "585a59cedd0cc656a48199d57aadcb658d06c8330a1a33acf267a5ecac552e66",
+  "seed": 42,
+  "sqlite": "3.45.3",
+  "station_count": 10,
+  "transport": "HTTPX ASGITransport (in-process)",
+  "trials": [
+    {
+      "committed_pages": 21,
+      "elapsed_seconds": 2.5,
+      "interrupted": false,
+      "mode": "serial",
+      "peak_active_requests": 1,
+      "requests": 26,
+      "simulator_peak_active_requests": 1,
+      "simulator_requests": 26,
+      "stations": {
+        "alder-ridge": {
+          "elapsed_seconds": 0.25,
+          "requests": 5,
+          "retries": 0
+        },
+        "bracken-bay": {
+          "elapsed_seconds": 0.09299999999348074,
+          "requests": 2,
+          "retries": 0
+        },
+        "cinder-pass": {
+          "elapsed_seconds": 0.1879999999946449,
+          "requests": 3,
+          "retries": 1
+        },
+        "dune-point": {
+          "elapsed_seconds": 0.34400000001187436,
+          "requests": 3,
+          "retries": 1
+        },
+        "elm-basin": {
+          "elapsed_seconds": 1.1710000000020955,
+          "requests": 3,
+          "retries": 1
+        },
+        "fern-hollow": {
+          "elapsed_seconds": 0.09400000001187436,
+          "requests": 2,
+          "retries": 0
+        },
+        "granite-fen": {
+          "elapsed_seconds": 0.09399999998277053,
+          "requests": 2,
+          "retries": 0
+        },
+        "heather-bank": {
+          "elapsed_seconds": 0.07800000000861473,
+          "requests": 2,
+          "retries": 0
+        },
+        "ironside-cliff": {
+          "elapsed_seconds": 0.10899999999674037,
+          "requests": 2,
+          "retries": 0
+        },
+        "juniper-flat": {
+          "elapsed_seconds": 0.07899999999790452,
+          "requests": 2,
+          "retries": 0
+        }
+      },
+      "workers": 1
+    },
+    {
+      "committed_pages": 21,
+      "elapsed_seconds": 1.2039999999979045,
+      "interrupted": false,
+      "mode": "bounded",
+      "peak_active_requests": 4,
+      "requests": 26,
+      "simulator_peak_active_requests": 4,
+      "simulator_requests": 26,
+      "stations": {
+        "alder-ridge": {
+          "elapsed_seconds": 0.1879999999946449,
+          "requests": 5,
+          "retries": 0
+        },
+        "bracken-bay": {
+          "elapsed_seconds": 0.09400000001187436,
+          "requests": 2,
+          "retries": 0
+        },
+        "cinder-pass": {
+          "elapsed_seconds": 0.17199999999138527,
+          "requests": 3,
+          "retries": 1
+        },
+        "dune-point": {
+          "elapsed_seconds": 0.26600000000325963,
+          "requests": 3,
+          "retries": 1
+        },
+        "elm-basin": {
+          "elapsed_seconds": 1.1099999999860302,
+          "requests": 3,
+          "retries": 1
+        },
+        "fern-hollow": {
+          "elapsed_seconds": 0.09400000001187436,
+          "requests": 2,
+          "retries": 0
+        },
+        "granite-fen": {
+          "elapsed_seconds": 0.07800000000861473,
+          "requests": 2,
+          "retries": 0
+        },
+        "heather-bank": {
+          "elapsed_seconds": 0.07800000000861473,
+          "requests": 2,
+          "retries": 0
+        },
+        "ironside-cliff": {
+          "elapsed_seconds": 0.09399999998277053,
+          "requests": 2,
+          "retries": 0
+        },
+        "juniper-flat": {
+          "elapsed_seconds": 0.09399999998277053,
+          "requests": 2,
+          "retries": 0
+        }
+      },
+      "workers": 4
+    }
+  ]
+}

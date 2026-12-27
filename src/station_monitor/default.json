@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "start_utc": "2025-01-15T12:00:00Z",
+  "window_minutes": 60,
+  "page_size": 3,
+  "base_delay_seconds": 0.025,
+  "stations": {
+    "alder-ridge": 5,
+    "bracken-bay": 10,
+    "cinder-pass": 15,
+    "dune-point": 10,
+    "elm-basin": 10,
+    "fern-hollow": 10,
+    "granite-fen": 10,
+    "heather-bank": 10,
+    "ironside-cliff": 10,
+    "juniper-flat": 10
+  },
+  "missing_slots": {"heather-bank": [2]},
+  "row_faults": {
+    "granite-fen": {"1": "missing_field", "3": "bad_measurement"},
+    "juniper-flat": {"1": "bad_timestamp"}
+  },
+  "duplicate_page_station": "alder-ridge",
+  "overlap_station": "bracken-bay",
+  "faults": {
+    "cinder-pass": {"0": ["unavailable"]},
+    "dune-point": {"0": ["delayed"]},
+    "elm-basin": {"0": ["rate_limited"]},
+    "ironside-cliff": {"1": "malformed"},
+    "juniper-flat": {"1": "invalid_cursor"}
+  },
+  "collection": {
+    "workers": 4,
+    "request_timeout_seconds": 0.16,
+    "retry_budget_seconds": 1.5,
+    "max_attempts": 4,
+    "backoff_seconds": 0.04
+  }
+}

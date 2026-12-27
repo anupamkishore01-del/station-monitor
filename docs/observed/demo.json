@@ -1,0 +1,16 @@
+{
+  "all_stations_complete": true,
+  "clean_csv_sha256": "17c47220145dbe4b4391314d6150e2bc589691fa01e55c3a4d4160c4fe8c2222",
+  "csv_identical_to_clean_run": true,
+  "failed_before_service_recovery": {
+    "ironside-cliff": "malformed JSON response",
+    "juniper-flat": "invalid next cursor"
+  },
+  "interrupted_after_pages": 5,
+  "observations": 60,
+  "output": "artifacts/demo/demo-ezeqaq4k",
+  "peak_active_requests_during_resume": 4,
+  "quarantined": 3,
+  "recovered_csv_sha256": "17c47220145dbe4b4391314d6150e2bc589691fa01e55c3a4d4160c4fe8c2222",
+  "unique_station_timestamp_keys": 60
+}
